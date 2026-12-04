@@ -1,14 +1,14 @@
 prompts=36497 families=86 models=['Mistral-7B', 'WizardLM-13B', 'Mixtral-8x7B', 'CodeLlama-34B', 'Yi-34B', 'Llama-2-70B'] slots=17568
-seed 0: best=Yi-34B lam*=0.08 (20s)
-seed 1: best=Yi-34B lam*=0.05 (41s)
-seed 2: best=Yi-34B lam*=0.02 (61s)
-seed 3: best=Yi-34B lam*=0.02 (83s)
-seed 4: best=Yi-34B lam*=0.035 (103s)
-seed 5: best=Yi-34B lam*=0.02 (122s)
-seed 6: best=Yi-34B lam*=0.01 (141s)
-seed 7: best=Yi-34B lam*=0.08 (159s)
-seed 8: best=Yi-34B lam*=0.05 (181s)
-seed 9: best=Yi-34B lam*=0.035 (199s)
+seed 0: best=Yi-34B lam*=0.08 (23s)
+seed 1: best=Yi-34B lam*=0.05 (50s)
+seed 2: best=Yi-34B lam*=0.02 (76s)
+seed 3: best=Yi-34B lam*=0.02 (99s)
+seed 4: best=Yi-34B lam*=0.035 (121s)
+seed 5: best=Yi-34B lam*=0.02 (146s)
+seed 6: best=Yi-34B lam*=0.01 (170s)
+seed 7: best=Yi-34B lam*=0.08 (192s)
+seed 8: best=Yi-34B lam*=0.05 (222s)
+seed 9: best=Yi-34B lam*=0.035 (246s)
                                   policy  step_acc  step_acc_ci95  wf_success  wf_success_ci95  energy_Wh  energy_Wh_ci95  carbon_g  carbon_g_ci95   ci_exec  ci_exec_ci95
 0                Small-only (Mistral-7B)    0.3059         0.0032      0.0227           0.0011     0.0341          0.0003    0.0044         0.0000  128.6408        0.3592
 1               Large-only (Llama-2-70B)    0.3300         0.0022      0.0605           0.0014     0.3189          0.0045    0.0410         0.0006  128.6250        0.3162

@@ -142,12 +142,15 @@ def main():
     ap.add_argument("--steps", type=int, default=4)
     ap.add_argument("--defer_frac", type=float, default=0.4)
     ap.add_argument("--slack_h", type=float, default=8.0)
+    ap.add_argument("--family_weighting", choices=["size", "uniform"], default="size")
+    ap.add_argument("--prefill_ratio", type=float, default=PREFILL_RATIO)
+    ap.add_argument("--use_total_params", action="store_true", help="energy scales with total (not active) parameters")
     a = ap.parse_args()
     os.makedirs(a.out, exist_ok=True)
     t0 = time.time()
 
     meta, Y, R, names = load_routerbench(os.path.join(a.data, "routerbench_0shot_compact.csv.gz"))
-    E = energy_matrix(meta, R, names)
+    E = energy_matrix(meta, R, names, use_total_params=a.use_total_params, prefill_ratio=a.prefill_ratio)
     EREF = float(np.median(E))
     ci = load_carbon(os.path.join(a.data, "uk_carbon_intensity_2024.csv"))
     ci_f, ci_a = ci["forecast"].values, ci["actual"].values
@@ -156,7 +159,6 @@ def main():
     print(f"prompts={len(meta)} families={meta.eval_name.nunique()} models={names} slots={n_slots}")
 
     i_small, i_large = names.index("Mistral-7B"), names.index("Llama-2-70B")
-    chain = [names.index("Mistral-7B"), names.index("Mixtral-8x7B"), names.index("Llama-2-70B")]
     LAMS = [0.0, 0.002, 0.005, 0.01, 0.02, 0.035, 0.05, 0.08, 0.12, 0.2, 0.3, 0.5, 0.8, 1.2, 2.0]
     rows, frontier, hourly = [], [], []
 
@@ -171,6 +173,9 @@ def main():
         Eh_te = expected_energy(meta.iloc[tr], E[tr], meta.iloc[te], names)
         acc_tr = Y[tr].mean(0)
         i_best = int(np.argmax(acc_tr))
+        # cascade chain: models on the train-set accuracy/energy Pareto front, cheapest first, ending at best-single
+        e_tr = E[tr].mean(0)
+        chain = [j for j in np.argsort(e_tr) if not any((acc_tr[k] >= acc_tr[j]) and (e_tr[k] < e_tr[j]) for k in range(len(names)))]
 
         # operating point chosen on validation: largest lambda whose step accuracy stays within 1 pp of best-single
         acc_best_va = Y[va, i_best].mean()
@@ -184,7 +189,8 @@ def main():
         fam_te = meta["eval_name"].values[te]
         fam_ids = {f: np.where(fam_te == f)[0] for f in np.unique(fam_te)}
         fams = list(fam_ids)
-        fam_pick = rng.choice(len(fams), a.workflows)
+        fam_w = np.array([len(fam_ids[f]) for f in fams], float) if a.family_weighting == "size" else np.ones(len(fams))
+        fam_pick = rng.choice(len(fams), a.workflows, p=fam_w / fam_w.sum())
         steps = np.stack([rng.choice(fam_ids[fams[f]], a.steps) for f in fam_pick])        # (W, L) indices into te
         hour_w = 1 + 0.6 * np.sin((np.arange(48) / 2 - 8) / 24 * 2 * np.pi)                # peak mid-afternoon
         slot_p = np.tile(hour_w, n_slots // 48 + 1)[:n_slots]; slot_p /= slot_p.sum()
@@ -229,7 +235,8 @@ def main():
                                                              np.argmax(Yt, 1))),
         }
         for k, (m, wf_c, when) in pol.items():
-            rows.append(dict(seed=seed, policy=k, lam_star=lam_star, best_single=names[i_best], **m))
+            rows.append(dict(seed=seed, policy=k, lam_star=lam_star, best_single=names[i_best],
+                             cascade_chain=">".join(names[j] for j in chain), **m))
             if seed == 0:
                 h = pd.Series(wf_c).groupby(pd.DatetimeIndex(ci.index[when]).hour).mean()
                 hourly += [dict(policy=k, hour=int(i), carbon_g=float(v)) for i, v in h.items()]

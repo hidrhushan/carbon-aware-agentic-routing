@@ -1,0 +1,40 @@
+name: reproduce
+on:
+  workflow_dispatch:
+  push:
+    paths: ["scripts/**", "requirements.txt", ".github/workflows/reproduce.yml"]
+permissions:
+  contents: write
+concurrency: {group: reproduce, cancel-in-progress: true}
+defaults:
+  run:
+    shell: bash
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.11"}
+      - run: pip install -r requirements.txt
+      - name: Fetch public data (once)
+        run: test -f data/routerbench_0shot_compact.csv.gz || python scripts/fetch_data.py
+      - name: Main simulation (10 seeds)
+        run: mkdir -p results && python scripts/simulate.py --seeds 10 --out results | tee results/results_log.txt
+      - name: Figures and tables
+        run: python scripts/make_figures.py results
+      - name: Commit data and main results
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data results
+          git commit -m "Main results from GitHub Actions run ${GITHUB_RUN_ID} [skip ci]" || echo "nothing to commit"
+          git pull --rebase && git push
+      - name: Sensitivity analysis
+        run: python scripts/sensitivity.py | tee results/sensitivity_log.txt
+      - name: Commit sensitivity results
+        run: |
+          git add results
+          git commit -m "Sensitivity results from GitHub Actions run ${GITHUB_RUN_ID} [skip ci]" || echo "nothing to commit"
+          git pull --rebase && git push

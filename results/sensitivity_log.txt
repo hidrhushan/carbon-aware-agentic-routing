@@ -1,7 +1,7 @@
 prompts=36497 families=86 models=['Mistral-7B', 'WizardLM-13B', 'Mixtral-8x7B', 'CodeLlama-34B', 'Yi-34B', 'Llama-2-70B'] slots=17568
-seed 0: best=Yi-34B lam*=0.08 (20s)
-seed 1: best=Yi-34B lam*=0.05 (45s)
-seed 2: best=Yi-34B lam*=0.02 (66s)
+seed 0: best=Yi-34B lam*=0.08 (24s)
+seed 1: best=Yi-34B lam*=0.05 (53s)
+seed 2: best=Yi-34B lam*=0.02 (79s)
                                   policy  step_acc  step_acc_ci95  wf_success  wf_success_ci95  energy_Wh  energy_Wh_ci95  carbon_g  carbon_g_ci95   ci_exec  ci_exec_ci95
 0                Small-only (Mistral-7B)    0.3064         0.0240      0.0220           0.0057     0.0340          0.0012    0.0044         0.0002  128.3357        1.5416
 1               Large-only (Llama-2-70B)    0.3272         0.0071      0.0581           0.0024     0.3180          0.0180    0.0409         0.0022  128.6744        1.8989
@@ -12,9 +12,9 @@ seed 2: best=Yi-34B lam*=0.02 (66s)
 6  Carbon-aware router + deferral (CARA)    0.6406         0.0182      0.2252           0.0166     0.0781          0.0252    0.0089         0.0025  113.7337        4.8340
 7       Oracle (cheapest correct; bound)    0.8195         0.0132      0.5258           0.0308     0.0651          0.0052    0.0084         0.0005  128.4626        2.1563
 prompts=36497 families=86 models=['Mistral-7B', 'WizardLM-13B', 'Mixtral-8x7B', 'CodeLlama-34B', 'Yi-34B', 'Llama-2-70B'] slots=17568
-seed 0: best=Yi-34B lam*=0.08 (20s)
-seed 1: best=Yi-34B lam*=0.05 (45s)
-seed 2: best=Yi-34B lam*=0.02 (64s)
+seed 0: best=Yi-34B lam*=0.08 (22s)
+seed 1: best=Yi-34B lam*=0.05 (44s)
+seed 2: best=Yi-34B lam*=0.02 (66s)
                                   policy  step_acc  step_acc_ci95  wf_success  wf_success_ci95  energy_Wh  energy_Wh_ci95  carbon_g  carbon_g_ci95   ci_exec  ci_exec_ci95
 0                Small-only (Mistral-7B)    0.3078         0.0241      0.1128           0.0201     0.0169          0.0004    0.0022         0.0001  129.1289        3.3169
 1               Large-only (Llama-2-70B)    0.3298         0.0110      0.1777           0.0099     0.1586          0.0090    0.0205         0.0013  129.4211        1.1721
@@ -25,9 +25,9 @@ seed 2: best=Yi-34B lam*=0.02 (64s)
 6  Carbon-aware router + deferral (CARA)    0.6416         0.0234      0.4394           0.0230     0.0389          0.0124    0.0044         0.0013  114.1534        3.1326
 7       Oracle (cheapest correct; bound)    0.8214         0.0174      0.6974           0.0280     0.0326          0.0033    0.0042         0.0005  129.0603        4.9478
 prompts=36497 families=86 models=['Mistral-7B', 'WizardLM-13B', 'Mixtral-8x7B', 'CodeLlama-34B', 'Yi-34B', 'Llama-2-70B'] slots=17568
-seed 0: best=Yi-34B lam*=0.08 (20s)
-seed 1: best=Yi-34B lam*=0.05 (41s)
-seed 2: best=Yi-34B lam*=0.02 (61s)
+seed 0: best=Yi-34B lam*=0.08 (21s)
+seed 1: best=Yi-34B lam*=0.05 (45s)
+seed 2: best=Yi-34B lam*=0.02 (66s)
                                   policy  step_acc  step_acc_ci95  wf_success  wf_success_ci95  energy_Wh  energy_Wh_ci95  carbon_g  carbon_g_ci95   ci_exec  ci_exec_ci95
 0                Small-only (Mistral-7B)    0.3053         0.0237      0.0085           0.0041     0.0684          0.0040    0.0088         0.0007  128.1615        3.9385
 1               Large-only (Llama-2-70B)    0.3306         0.0033      0.0143           0.0059     0.6371          0.0378    0.0819         0.0053  128.4704        2.3384
@@ -38,9 +38,9 @@ seed 2: best=Yi-34B lam*=0.02 (61s)
 6  Carbon-aware router + deferral (CARA)    0.6403         0.0174      0.0837           0.0166     0.1566          0.0503    0.0178         0.0051  113.6332        4.4433
 7       Oracle (cheapest correct; bound)    0.8220         0.0131      0.3565           0.0238     0.1316          0.0082    0.0169         0.0015  128.2701        3.8305
 prompts=36497 families=86 models=['Mistral-7B', 'WizardLM-13B', 'Mixtral-8x7B', 'CodeLlama-34B', 'Yi-34B', 'Llama-2-70B'] slots=17568
-seed 0: best=Yi-34B lam*=0.08 (20s)
-seed 1: best=Yi-34B lam*=0.05 (42s)
-seed 2: best=Yi-34B lam*=0.02 (59s)
+seed 0: best=Yi-34B lam*=0.08 (21s)
+seed 1: best=Yi-34B lam*=0.05 (48s)
+seed 2: best=Yi-34B lam*=0.02 (77s)
                                   policy  step_acc  step_acc_ci95  wf_success  wf_success_ci95  energy_Wh  energy_Wh_ci95  carbon_g  carbon_g_ci95   ci_exec  ci_exec_ci95
 0                Small-only (Mistral-7B)    0.3064         0.0240      0.0220           0.0057     0.0340          0.0012    0.0044         0.0002  128.3357        1.5416
 1               Large-only (Llama-2-70B)    0.3272         0.0071      0.0581           0.0024     0.3180          0.0180    0.0409         0.0022  128.6744        1.8989
@@ -51,9 +51,9 @@ seed 2: best=Yi-34B lam*=0.02 (59s)
 6  Carbon-aware router + deferral (CARA)    0.6399         0.0189      0.2245           0.0171     0.0772          0.0244    0.0091         0.0025  118.0818        5.0864
 7       Oracle (cheapest correct; bound)    0.8195         0.0132      0.5258           0.0308     0.0651          0.0052    0.0084         0.0005  128.4626        2.1563
 prompts=36497 families=86 models=['Mistral-7B', 'WizardLM-13B', 'Mixtral-8x7B', 'CodeLlama-34B', 'Yi-34B', 'Llama-2-70B'] slots=17568
-seed 0: best=Yi-34B lam*=0.08 (18s)
-seed 1: best=Yi-34B lam*=0.05 (38s)
-seed 2: best=Yi-34B lam*=0.02 (58s)
+seed 0: best=Yi-34B lam*=0.08 (26s)
+seed 1: best=Yi-34B lam*=0.05 (48s)
+seed 2: best=Yi-34B lam*=0.02 (77s)
                                   policy  step_acc  step_acc_ci95  wf_success  wf_success_ci95  energy_Wh  energy_Wh_ci95  carbon_g  carbon_g_ci95   ci_exec  ci_exec_ci95
 0                Small-only (Mistral-7B)    0.3064         0.0240      0.0220           0.0057     0.0340          0.0012    0.0044         0.0002  128.3357        1.5416
 1               Large-only (Llama-2-70B)    0.3272         0.0071      0.0581           0.0024     0.3180          0.0180    0.0409         0.0022  128.6744        1.8989
@@ -64,9 +64,9 @@ seed 2: best=Yi-34B lam*=0.02 (58s)
 6  Carbon-aware router + deferral (CARA)    0.6412         0.0163      0.2260           0.0136     0.0798          0.0268    0.0084         0.0025  105.2416        4.3942
 7       Oracle (cheapest correct; bound)    0.8195         0.0132      0.5258           0.0308     0.0651          0.0052    0.0084         0.0005  128.4626        2.1563
 prompts=36497 families=86 models=['Mistral-7B', 'WizardLM-13B', 'Mixtral-8x7B', 'CodeLlama-34B', 'Yi-34B', 'Llama-2-70B'] slots=17568
-seed 0: best=Yi-34B lam*=0.08 (20s)
-seed 1: best=Yi-34B lam*=0.05 (41s)
-seed 2: best=Yi-34B lam*=0.02 (61s)
+seed 0: best=Yi-34B lam*=0.08 (23s)
+seed 1: best=Yi-34B lam*=0.05 (43s)
+seed 2: best=Yi-34B lam*=0.02 (65s)
                                   policy  step_acc  step_acc_ci95  wf_success  wf_success_ci95  energy_Wh  energy_Wh_ci95  carbon_g  carbon_g_ci95   ci_exec  ci_exec_ci95
 0                Small-only (Mistral-7B)    0.3064         0.0240      0.0220           0.0057     0.0340          0.0012    0.0044         0.0002  128.3357        1.5416
 1               Large-only (Llama-2-70B)    0.3272         0.0071      0.0581           0.0024     0.3180          0.0180    0.0409         0.0022  128.6744        1.8989
@@ -77,9 +77,9 @@ seed 2: best=Yi-34B lam*=0.02 (61s)
 6  Carbon-aware router + deferral (CARA)    0.6400         0.0189      0.2249           0.0173     0.0773          0.0241    0.0091         0.0025  117.8156        4.7944
 7       Oracle (cheapest correct; bound)    0.8195         0.0132      0.5258           0.0308     0.0651          0.0052    0.0084         0.0005  128.4626        2.1563
 prompts=36497 families=86 models=['Mistral-7B', 'WizardLM-13B', 'Mixtral-8x7B', 'CodeLlama-34B', 'Yi-34B', 'Llama-2-70B'] slots=17568
-seed 0: best=Yi-34B lam*=0.08 (18s)
-seed 1: best=Yi-34B lam*=0.05 (44s)
-seed 2: best=Yi-34B lam*=0.02 (63s)
+seed 0: best=Yi-34B lam*=0.08 (28s)
+seed 1: best=Yi-34B lam*=0.05 (52s)
+seed 2: best=Yi-34B lam*=0.02 (74s)
                                   policy  step_acc  step_acc_ci95  wf_success  wf_success_ci95  energy_Wh  energy_Wh_ci95  carbon_g  carbon_g_ci95   ci_exec  ci_exec_ci95
 0                Small-only (Mistral-7B)    0.3064         0.0240      0.0220           0.0057     0.0340          0.0012    0.0044         0.0002  128.3357        1.5416
 1               Large-only (Llama-2-70B)    0.3272         0.0071      0.0581           0.0024     0.3180          0.0180    0.0409         0.0022  128.6744        1.8989
@@ -90,9 +90,9 @@ seed 2: best=Yi-34B lam*=0.02 (63s)
 6  Carbon-aware router + deferral (CARA)    0.6411         0.0169      0.2250           0.0169     0.0798          0.0272    0.0085         0.0025  106.7363        4.9361
 7       Oracle (cheapest correct; bound)    0.8195         0.0132      0.5258           0.0308     0.0651          0.0052    0.0084         0.0005  128.4626        2.1563
 prompts=36497 families=86 models=['Mistral-7B', 'WizardLM-13B', 'Mixtral-8x7B', 'CodeLlama-34B', 'Yi-34B', 'Llama-2-70B'] slots=17568
-seed 0: best=Yi-34B lam*=0.08 (24s)
-seed 1: best=Yi-34B lam*=0.05 (43s)
-seed 2: best=Yi-34B lam*=0.02 (68s)
+seed 0: best=Yi-34B lam*=0.08 (22s)
+seed 1: best=Yi-34B lam*=0.05 (50s)
+seed 2: best=Yi-34B lam*=0.02 (81s)
                                   policy  step_acc  step_acc_ci95  wf_success  wf_success_ci95  energy_Wh  energy_Wh_ci95  carbon_g  carbon_g_ci95   ci_exec  ci_exec_ci95
 0                Small-only (Mistral-7B)    0.2470         0.0099      0.0316           0.0150     0.0303          0.0069    0.0039         0.0008  128.5747        3.8951
 1               Large-only (Llama-2-70B)    0.0921         0.0096      0.0270           0.0033     0.3516          0.0474    0.0452         0.0071  128.5276        3.2801
@@ -103,9 +103,9 @@ seed 2: best=Yi-34B lam*=0.02 (68s)
 6  Carbon-aware router + deferral (CARA)    0.5526         0.0236      0.2227           0.0352     0.0509          0.0169    0.0057         0.0018  112.7820        2.8925
 7       Oracle (cheapest correct; bound)    0.7229         0.0217      0.4882           0.0207     0.0503          0.0125    0.0064         0.0014  128.3035        4.6934
 prompts=36497 families=86 models=['Mistral-7B', 'WizardLM-13B', 'Mixtral-8x7B', 'CodeLlama-34B', 'Yi-34B', 'Llama-2-70B'] slots=17568
-seed 0: best=Yi-34B lam*=0.12 (19s)
-seed 1: best=Yi-34B lam*=0.05 (38s)
-seed 2: best=Yi-34B lam*=0.035 (59s)
+seed 0: best=Yi-34B lam*=0.12 (21s)
+seed 1: best=Yi-34B lam*=0.05 (48s)
+seed 2: best=Yi-34B lam*=0.035 (73s)
                                   policy  step_acc  step_acc_ci95  wf_success  wf_success_ci95  energy_Wh  energy_Wh_ci95  carbon_g  carbon_g_ci95   ci_exec  ci_exec_ci95
 0                Small-only (Mistral-7B)    0.3064         0.0240      0.0220           0.0057     0.0563          0.0010    0.0072         0.0001  128.4439        1.8598
 1               Large-only (Llama-2-70B)    0.3272         0.0071      0.0581           0.0024     0.5302          0.0218    0.0682         0.0027  128.6475        2.0959
@@ -116,9 +116,9 @@ seed 2: best=Yi-34B lam*=0.035 (59s)
 6  Carbon-aware router + deferral (CARA)    0.6397         0.0210      0.2228           0.0248     0.1525          0.0371    0.0174         0.0041  114.3018        2.0131
 7       Oracle (cheapest correct; bound)    0.8194         0.0126      0.5254           0.0296     0.1131          0.0085    0.0145         0.0008  128.4621        2.4918
 prompts=36497 families=86 models=['Mistral-7B', 'WizardLM-13B', 'Mixtral-8x7B', 'CodeLlama-34B', 'Yi-34B', 'Llama-2-70B'] slots=17568
-seed 0: best=Yi-34B lam*=0.035 (20s)
-seed 1: best=Yi-34B lam*=0.035 (41s)
-seed 2: best=Yi-34B lam*=0.02 (61s)
+seed 0: best=Yi-34B lam*=0.035 (24s)
+seed 1: best=Yi-34B lam*=0.035 (51s)
+seed 2: best=Yi-34B lam*=0.02 (89s)
                                   policy  step_acc  step_acc_ci95  wf_success  wf_success_ci95  energy_Wh  energy_Wh_ci95  carbon_g  carbon_g_ci95   ci_exec  ci_exec_ci95
 0                Small-only (Mistral-7B)    0.3064         0.0240      0.0220           0.0057     0.0340          0.0012    0.0044         0.0002  128.3357        1.5416
 1               Large-only (Llama-2-70B)    0.3272         0.0071      0.0581           0.0024     0.3180          0.0180    0.0409         0.0022  128.6744        1.8989

@@ -3,7 +3,7 @@
  "platform": "Linux-7.0.0-1020-azure-x86_64-with-glibc2.43",
  "numpy": "1.26.4",
  "pandas": "2.2.3",
- "runtime_s": 65.9,
+ "runtime_s": 79.5,
  "args": {
   "seeds": 3,
   "data": "data",

@@ -1,0 +1,130 @@
+prompts=36497 families=86 models=['Mistral-7B', 'WizardLM-13B', 'Mixtral-8x7B', 'CodeLlama-34B', 'Yi-34B', 'Llama-2-70B'] slots=17568
+seed 0: best=Yi-34B lam*=0.08 (20s)
+seed 1: best=Yi-34B lam*=0.05 (45s)
+seed 2: best=Yi-34B lam*=0.02 (66s)
+                                  policy  step_acc  step_acc_ci95  wf_success  wf_success_ci95  energy_Wh  energy_Wh_ci95  carbon_g  carbon_g_ci95   ci_exec  ci_exec_ci95
+0                Small-only (Mistral-7B)    0.3064         0.0240      0.0220           0.0057     0.0340          0.0012    0.0044         0.0002  128.3357        1.5416
+1               Large-only (Llama-2-70B)    0.3272         0.0071      0.0581           0.0024     0.3180          0.0180    0.0409         0.0022  128.6744        1.8989
+2                            Best-single    0.6482         0.0078      0.2384           0.0156     0.1771          0.0057    0.0228         0.0005  128.8315        1.4620
+3                       Verifier cascade    0.6764         0.0134      0.2439           0.0164     0.1173          0.0070    0.0152         0.0008  129.2887        1.8114
+4                    Energy-aware router    0.6392         0.0140      0.2250           0.0136     0.0737          0.0179    0.0095         0.0023  128.5597        2.8710
+5                    Carbon-aware router    0.6394         0.0194      0.2240           0.0170     0.0764          0.0234    0.0093         0.0025  122.3296        4.8442
+6  Carbon-aware router + deferral (CARA)    0.6406         0.0182      0.2252           0.0166     0.0781          0.0252    0.0089         0.0025  113.7337        4.8340
+7       Oracle (cheapest correct; bound)    0.8195         0.0132      0.5258           0.0308     0.0651          0.0052    0.0084         0.0005  128.4626        2.1563
+prompts=36497 families=86 models=['Mistral-7B', 'WizardLM-13B', 'Mixtral-8x7B', 'CodeLlama-34B', 'Yi-34B', 'Llama-2-70B'] slots=17568
+seed 0: best=Yi-34B lam*=0.08 (20s)
+seed 1: best=Yi-34B lam*=0.05 (45s)
+seed 2: best=Yi-34B lam*=0.02 (64s)
+                                  policy  step_acc  step_acc_ci95  wf_success  wf_success_ci95  energy_Wh  energy_Wh_ci95  carbon_g  carbon_g_ci95   ci_exec  ci_exec_ci95
+0                Small-only (Mistral-7B)    0.3078         0.0241      0.1128           0.0201     0.0169          0.0004    0.0022         0.0001  129.1289        3.3169
+1               Large-only (Llama-2-70B)    0.3298         0.0110      0.1777           0.0099     0.1586          0.0090    0.0205         0.0013  129.4211        1.1721
+2                            Best-single    0.6483         0.0114      0.4506           0.0121     0.0884          0.0041    0.0114         0.0006  129.3902        1.4753
+3                       Verifier cascade    0.6784         0.0183      0.4781           0.0218     0.0583          0.0019    0.0075         0.0002  128.4899        6.2389
+4                    Energy-aware router    0.6404         0.0230      0.4376           0.0237     0.0369          0.0092    0.0048         0.0012  128.8854        1.0039
+5                    Carbon-aware router    0.6411         0.0258      0.4390           0.0248     0.0380          0.0117    0.0047         0.0013  122.7846        2.4406
+6  Carbon-aware router + deferral (CARA)    0.6416         0.0234      0.4394           0.0230     0.0389          0.0124    0.0044         0.0013  114.1534        3.1326
+7       Oracle (cheapest correct; bound)    0.8214         0.0174      0.6974           0.0280     0.0326          0.0033    0.0042         0.0005  129.0603        4.9478
+prompts=36497 families=86 models=['Mistral-7B', 'WizardLM-13B', 'Mixtral-8x7B', 'CodeLlama-34B', 'Yi-34B', 'Llama-2-70B'] slots=17568
+seed 0: best=Yi-34B lam*=0.08 (20s)
+seed 1: best=Yi-34B lam*=0.05 (41s)
+seed 2: best=Yi-34B lam*=0.02 (61s)
+                                  policy  step_acc  step_acc_ci95  wf_success  wf_success_ci95  energy_Wh  energy_Wh_ci95  carbon_g  carbon_g_ci95   ci_exec  ci_exec_ci95
+0                Small-only (Mistral-7B)    0.3053         0.0237      0.0085           0.0041     0.0684          0.0040    0.0088         0.0007  128.1615        3.9385
+1               Large-only (Llama-2-70B)    0.3306         0.0033      0.0143           0.0059     0.6371          0.0378    0.0819         0.0053  128.4704        2.3384
+2                            Best-single    0.6493         0.0112      0.0913           0.0151     0.3546          0.0119    0.0454         0.0021  128.0612        3.1550
+3                       Verifier cascade    0.6752         0.0178      0.0779           0.0077     0.2350          0.0109    0.0302         0.0019  128.5971        3.4478
+4                    Energy-aware router    0.6394         0.0133      0.0833           0.0180     0.1477          0.0366    0.0190         0.0050  128.5355        3.2060
+5                    Carbon-aware router    0.6394         0.0190      0.0833           0.0163     0.1531          0.0466    0.0187         0.0053  122.0119        3.0028
+6  Carbon-aware router + deferral (CARA)    0.6403         0.0174      0.0837           0.0166     0.1566          0.0503    0.0178         0.0051  113.6332        4.4433
+7       Oracle (cheapest correct; bound)    0.8220         0.0131      0.3565           0.0238     0.1316          0.0082    0.0169         0.0015  128.2701        3.8305
+prompts=36497 families=86 models=['Mistral-7B', 'WizardLM-13B', 'Mixtral-8x7B', 'CodeLlama-34B', 'Yi-34B', 'Llama-2-70B'] slots=17568
+seed 0: best=Yi-34B lam*=0.08 (20s)
+seed 1: best=Yi-34B lam*=0.05 (42s)
+seed 2: best=Yi-34B lam*=0.02 (59s)
+                                  policy  step_acc  step_acc_ci95  wf_success  wf_success_ci95  energy_Wh  energy_Wh_ci95  carbon_g  carbon_g_ci95   ci_exec  ci_exec_ci95
+0                Small-only (Mistral-7B)    0.3064         0.0240      0.0220           0.0057     0.0340          0.0012    0.0044         0.0002  128.3357        1.5416
+1               Large-only (Llama-2-70B)    0.3272         0.0071      0.0581           0.0024     0.3180          0.0180    0.0409         0.0022  128.6744        1.8989
+2                            Best-single    0.6482         0.0078      0.2384           0.0156     0.1771          0.0057    0.0228         0.0005  128.8315        1.4620
+3                       Verifier cascade    0.6764         0.0134      0.2439           0.0164     0.1173          0.0070    0.0152         0.0008  129.2887        1.8114
+4                    Energy-aware router    0.6392         0.0140      0.2250           0.0136     0.0737          0.0179    0.0095         0.0023  128.5597        2.8710
+5                    Carbon-aware router    0.6394         0.0194      0.2240           0.0170     0.0764          0.0234    0.0093         0.0025  122.3296        4.8442
+6  Carbon-aware router + deferral (CARA)    0.6399         0.0189      0.2245           0.0171     0.0772          0.0244    0.0091         0.0025  118.0818        5.0864
+7       Oracle (cheapest correct; bound)    0.8195         0.0132      0.5258           0.0308     0.0651          0.0052    0.0084         0.0005  128.4626        2.1563
+prompts=36497 families=86 models=['Mistral-7B', 'WizardLM-13B', 'Mixtral-8x7B', 'CodeLlama-34B', 'Yi-34B', 'Llama-2-70B'] slots=17568
+seed 0: best=Yi-34B lam*=0.08 (18s)
+seed 1: best=Yi-34B lam*=0.05 (38s)
+seed 2: best=Yi-34B lam*=0.02 (58s)
+                                  policy  step_acc  step_acc_ci95  wf_success  wf_success_ci95  energy_Wh  energy_Wh_ci95  carbon_g  carbon_g_ci95   ci_exec  ci_exec_ci95
+0                Small-only (Mistral-7B)    0.3064         0.0240      0.0220           0.0057     0.0340          0.0012    0.0044         0.0002  128.3357        1.5416
+1               Large-only (Llama-2-70B)    0.3272         0.0071      0.0581           0.0024     0.3180          0.0180    0.0409         0.0022  128.6744        1.8989
+2                            Best-single    0.6482         0.0078      0.2384           0.0156     0.1771          0.0057    0.0228         0.0005  128.8315        1.4620
+3                       Verifier cascade    0.6764         0.0134      0.2439           0.0164     0.1173          0.0070    0.0152         0.0008  129.2887        1.8114
+4                    Energy-aware router    0.6392         0.0140      0.2250           0.0136     0.0737          0.0179    0.0095         0.0023  128.5597        2.8710
+5                    Carbon-aware router    0.6394         0.0194      0.2240           0.0170     0.0764          0.0234    0.0093         0.0025  122.3296        4.8442
+6  Carbon-aware router + deferral (CARA)    0.6412         0.0163      0.2260           0.0136     0.0798          0.0268    0.0084         0.0025  105.2416        4.3942
+7       Oracle (cheapest correct; bound)    0.8195         0.0132      0.5258           0.0308     0.0651          0.0052    0.0084         0.0005  128.4626        2.1563
+prompts=36497 families=86 models=['Mistral-7B', 'WizardLM-13B', 'Mixtral-8x7B', 'CodeLlama-34B', 'Yi-34B', 'Llama-2-70B'] slots=17568
+seed 0: best=Yi-34B lam*=0.08 (20s)
+seed 1: best=Yi-34B lam*=0.05 (41s)
+seed 2: best=Yi-34B lam*=0.02 (61s)
+                                  policy  step_acc  step_acc_ci95  wf_success  wf_success_ci95  energy_Wh  energy_Wh_ci95  carbon_g  carbon_g_ci95   ci_exec  ci_exec_ci95
+0                Small-only (Mistral-7B)    0.3064         0.0240      0.0220           0.0057     0.0340          0.0012    0.0044         0.0002  128.3357        1.5416
+1               Large-only (Llama-2-70B)    0.3272         0.0071      0.0581           0.0024     0.3180          0.0180    0.0409         0.0022  128.6744        1.8989
+2                            Best-single    0.6482         0.0078      0.2384           0.0156     0.1771          0.0057    0.0228         0.0005  128.8315        1.4620
+3                       Verifier cascade    0.6764         0.0134      0.2439           0.0164     0.1173          0.0070    0.0152         0.0008  129.2887        1.8114
+4                    Energy-aware router    0.6392         0.0140      0.2250           0.0136     0.0737          0.0179    0.0095         0.0023  128.5597        2.8710
+5                    Carbon-aware router    0.6394         0.0194      0.2240           0.0170     0.0764          0.0234    0.0093         0.0025  122.3296        4.8442
+6  Carbon-aware router + deferral (CARA)    0.6400         0.0189      0.2249           0.0173     0.0773          0.0241    0.0091         0.0025  117.8156        4.7944
+7       Oracle (cheapest correct; bound)    0.8195         0.0132      0.5258           0.0308     0.0651          0.0052    0.0084         0.0005  128.4626        2.1563
+prompts=36497 families=86 models=['Mistral-7B', 'WizardLM-13B', 'Mixtral-8x7B', 'CodeLlama-34B', 'Yi-34B', 'Llama-2-70B'] slots=17568
+seed 0: best=Yi-34B lam*=0.08 (18s)
+seed 1: best=Yi-34B lam*=0.05 (44s)
+seed 2: best=Yi-34B lam*=0.02 (63s)
+                                  policy  step_acc  step_acc_ci95  wf_success  wf_success_ci95  energy_Wh  energy_Wh_ci95  carbon_g  carbon_g_ci95   ci_exec  ci_exec_ci95
+0                Small-only (Mistral-7B)    0.3064         0.0240      0.0220           0.0057     0.0340          0.0012    0.0044         0.0002  128.3357        1.5416
+1               Large-only (Llama-2-70B)    0.3272         0.0071      0.0581           0.0024     0.3180          0.0180    0.0409         0.0022  128.6744        1.8989
+2                            Best-single    0.6482         0.0078      0.2384           0.0156     0.1771          0.0057    0.0228         0.0005  128.8315        1.4620
+3                       Verifier cascade    0.6764         0.0134      0.2439           0.0164     0.1173          0.0070    0.0152         0.0008  129.2887        1.8114
+4                    Energy-aware router    0.6392         0.0140      0.2250           0.0136     0.0737          0.0179    0.0095         0.0023  128.5597        2.8710
+5                    Carbon-aware router    0.6394         0.0194      0.2240           0.0170     0.0764          0.0234    0.0093         0.0025  122.3296        4.8442
+6  Carbon-aware router + deferral (CARA)    0.6411         0.0169      0.2250           0.0169     0.0798          0.0272    0.0085         0.0025  106.7363        4.9361
+7       Oracle (cheapest correct; bound)    0.8195         0.0132      0.5258           0.0308     0.0651          0.0052    0.0084         0.0005  128.4626        2.1563
+prompts=36497 families=86 models=['Mistral-7B', 'WizardLM-13B', 'Mixtral-8x7B', 'CodeLlama-34B', 'Yi-34B', 'Llama-2-70B'] slots=17568
+seed 0: best=Yi-34B lam*=0.08 (24s)
+seed 1: best=Yi-34B lam*=0.05 (43s)
+seed 2: best=Yi-34B lam*=0.02 (68s)
+                                  policy  step_acc  step_acc_ci95  wf_success  wf_success_ci95  energy_Wh  energy_Wh_ci95  carbon_g  carbon_g_ci95   ci_exec  ci_exec_ci95
+0                Small-only (Mistral-7B)    0.2470         0.0099      0.0316           0.0150     0.0303          0.0069    0.0039         0.0008  128.5747        3.8951
+1               Large-only (Llama-2-70B)    0.0921         0.0096      0.0270           0.0033     0.3516          0.0474    0.0452         0.0071  128.5276        3.2801
+2                            Best-single    0.5389         0.0257      0.2161           0.0209     0.1535          0.0323    0.0197         0.0045  128.3026        6.5845
+3                       Verifier cascade    0.5820         0.0162      0.2251           0.0150     0.1034          0.0155    0.0133         0.0022  128.3600        3.6100
+4                    Energy-aware router    0.5521         0.0243      0.2227           0.0322     0.0492          0.0213    0.0064         0.0028  129.3210        5.0855
+5                    Carbon-aware router    0.5520         0.0243      0.2227           0.0357     0.0495          0.0161    0.0060         0.0018  120.9897        3.9923
+6  Carbon-aware router + deferral (CARA)    0.5526         0.0236      0.2227           0.0352     0.0509          0.0169    0.0057         0.0018  112.7820        2.8925
+7       Oracle (cheapest correct; bound)    0.7229         0.0217      0.4882           0.0207     0.0503          0.0125    0.0064         0.0014  128.3035        4.6934
+prompts=36497 families=86 models=['Mistral-7B', 'WizardLM-13B', 'Mixtral-8x7B', 'CodeLlama-34B', 'Yi-34B', 'Llama-2-70B'] slots=17568
+seed 0: best=Yi-34B lam*=0.12 (19s)
+seed 1: best=Yi-34B lam*=0.05 (38s)
+seed 2: best=Yi-34B lam*=0.035 (59s)
+                                  policy  step_acc  step_acc_ci95  wf_success  wf_success_ci95  energy_Wh  energy_Wh_ci95  carbon_g  carbon_g_ci95   ci_exec  ci_exec_ci95
+0                Small-only (Mistral-7B)    0.3064         0.0240      0.0220           0.0057     0.0563          0.0010    0.0072         0.0001  128.4439        1.8598
+1               Large-only (Llama-2-70B)    0.3272         0.0071      0.0581           0.0024     0.5302          0.0218    0.0682         0.0027  128.6475        2.0959
+2                            Best-single    0.6482         0.0078      0.2384           0.0156     0.2829          0.0077    0.0364         0.0007  128.7479        1.6591
+3                       Verifier cascade    0.6764         0.0134      0.2439           0.0164     0.1971          0.0093    0.0254         0.0010  129.1108        1.7129
+4                    Energy-aware router    0.6390         0.0194      0.2219           0.0237     0.1452          0.0294    0.0187         0.0039  128.5054        2.6511
+5                    Carbon-aware router    0.6387         0.0230      0.2219           0.0266     0.1497          0.0357    0.0184         0.0042  122.8056        2.3596
+6  Carbon-aware router + deferral (CARA)    0.6397         0.0210      0.2228           0.0248     0.1525          0.0371    0.0174         0.0041  114.3018        2.0131
+7       Oracle (cheapest correct; bound)    0.8194         0.0126      0.5254           0.0296     0.1131          0.0085    0.0145         0.0008  128.4621        2.4918
+prompts=36497 families=86 models=['Mistral-7B', 'WizardLM-13B', 'Mixtral-8x7B', 'CodeLlama-34B', 'Yi-34B', 'Llama-2-70B'] slots=17568
+seed 0: best=Yi-34B lam*=0.035 (20s)
+seed 1: best=Yi-34B lam*=0.035 (41s)
+seed 2: best=Yi-34B lam*=0.02 (61s)
+                                  policy  step_acc  step_acc_ci95  wf_success  wf_success_ci95  energy_Wh  energy_Wh_ci95  carbon_g  carbon_g_ci95   ci_exec  ci_exec_ci95
+0                Small-only (Mistral-7B)    0.3064         0.0240      0.0220           0.0057     0.0340          0.0012    0.0044         0.0002  128.3357        1.5416
+1               Large-only (Llama-2-70B)    0.3272         0.0071      0.0581           0.0024     0.3180          0.0180    0.0409         0.0022  128.6744        1.8989
+2                            Best-single    0.6482         0.0078      0.2384           0.0156     0.1771          0.0057    0.0228         0.0005  128.8315        1.4620
+3                       Verifier cascade    0.6514         0.0076      0.2151           0.0094     0.1323          0.0063    0.0171         0.0007  129.4215        1.1322
+4                    Energy-aware router    0.6399         0.0095      0.2259           0.0105     0.1167          0.0333    0.0150         0.0043  128.6404        1.5660
+5                    Carbon-aware router    0.6393         0.0090      0.2251           0.0113     0.1206          0.0280    0.0144         0.0035  119.1588        1.2741
+6  Carbon-aware router + deferral (CARA)    0.6403         0.0084      0.2260           0.0117     0.1243          0.0284    0.0138         0.0033  110.9643        1.5669
+7       Oracle (cheapest correct; bound)    0.8192         0.0120      0.5255           0.0291     0.0859          0.0034    0.0110         0.0003  128.5091        1.7564

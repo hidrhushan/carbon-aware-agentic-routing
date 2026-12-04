@@ -1,0 +1,33 @@
+policy,reference,metric,mean_diff,mean_rel_change_pct,paired_t_p
+Small-only (Mistral-7B),Best-single,wf_success,-0.21643333333333334,-90.78414712063166,0.0002888045070107049
+Small-only (Mistral-7B),Best-single,carbon_g,-0.018451666495253333,-80.85703412274128,6.0342392502472194e-05
+Small-only (Mistral-7B),Energy-aware router,wf_success,-0.20303333333333332,-90.24089225130028,0.0001903215693190972
+Small-only (Mistral-7B),Energy-aware router,carbon_g,-0.005102733837827751,-53.644959314165405,0.009038490700445464
+Large-only (Llama-2-70B),Best-single,wf_success,-0.1803,-75.61275053730414,0.0005007296857945878
+Large-only (Llama-2-70B),Best-single,carbon_g,0.018095435349395828,79.28859979501934,0.0005613497737897828
+Large-only (Llama-2-70B),Energy-aware router,wf_success,-0.16690000000000002,-74.16852483245529,0.00034911836122244783
+Large-only (Llama-2-70B),Energy-aware router,carbon_g,0.03144436800682141,335.1913535757598,0.0010847310754198323
+Best-single,Best-single,wf_success,0.0,0.0,1.0
+Best-single,Best-single,carbon_g,0.0,0.0,1.0
+Best-single,Energy-aware router,wf_success,0.013399999999999995,6.03500496109631,0.17368918332963557
+Best-single,Energy-aware router,carbon_g,0.013348932657425585,142.48846918084678,0.002075697087812847
+Verifier cascade,Best-single,wf_success,0.005500000000000005,2.349780897511218,0.38758960380562846
+Verifier cascade,Best-single,carbon_g,-0.007655964827657063,-33.55375633243991,0.00020827918088378645
+Verifier cascade,Energy-aware router,wf_success,0.0189,8.418579300684659,0.03253167026673813
+Verifier cascade,Energy-aware router,carbon_g,0.005692967829768522,61.28182906512293,0.015155615796635023
+Energy-aware router,Best-single,wf_success,-0.013399999999999995,-5.544080643606283,0.17368918332963557
+Energy-aware router,Best-single,carbon_g,-0.013348932657425585,-58.479891806165355,0.002075697087812847
+Energy-aware router,Energy-aware router,wf_success,0.0,0.0,1.0
+Energy-aware router,Energy-aware router,carbon_g,0.0,0.0,1.0
+Carbon-aware router,Best-single,wf_success,-0.014400000000000005,-5.956842424328653,0.18209098389906078
+Carbon-aware router,Best-single,carbon_g,-0.013478740114077084,-59.04683615607659,0.0024744152504585022
+Carbon-aware router,Energy-aware router,wf_success,-0.0010000000000000102,-0.4546326229156665,0.34157307804077774
+Carbon-aware router,Energy-aware router,carbon_g,-0.00012980745665149931,-1.450858861985993,0.1759407116870705
+Carbon-aware router + deferral (CARA),Best-single,wf_success,-0.013433333333333334,-5.547982398063233,0.20584156422579536
+Carbon-aware router + deferral (CARA),Best-single,carbon_g,-0.014319246043071733,-62.730665318422055,0.002167399927315455
+Carbon-aware router + deferral (CARA),Energy-aware router,wf_success,-3.333333333333891e-05,-0.024348370009878252,0.9709503553112888
+Carbon-aware router + deferral (CARA),Energy-aware router,carbon_g,-0.0009703133856461468,-10.374943237095625,0.003908972414488795
+Oracle (cheapest correct; bound),Best-single,wf_success,0.28743333333333326,120.75642865204254,0.0013631877044081781
+Oracle (cheapest correct; bound),Best-single,carbon_g,-0.014460469692891461,-63.37115226211856,3.583163533361749e-05
+Oracle (cheapest correct; bound),Energy-aware router,wf_success,0.3008333333333333,133.7097894573197,0.00019354574766428545
+Oracle (cheapest correct; bound),Energy-aware router,carbon_g,-0.001111537035465876,-11.193956343928928,0.17856263596074967

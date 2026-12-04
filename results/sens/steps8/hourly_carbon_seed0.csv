@@ -1,0 +1,193 @@
+policy,hour,carbon_g
+Small-only (Mistral-7B),0,0.00740734748631068
+Small-only (Mistral-7B),1,0.006336397541222222
+Small-only (Mistral-7B),2,0.006095145320113637
+Small-only (Mistral-7B),3,0.006005582496551725
+Small-only (Mistral-7B),4,0.007460449729188083
+Small-only (Mistral-7B),5,0.008976092526477733
+Small-only (Mistral-7B),6,0.007902464584735973
+Small-only (Mistral-7B),7,0.008177489006363637
+Small-only (Mistral-7B),8,0.008658000235803572
+Small-only (Mistral-7B),9,0.008030066425931001
+Small-only (Mistral-7B),10,0.008589802991947565
+Small-only (Mistral-7B),11,0.007709350778998806
+Small-only (Mistral-7B),12,0.008006359957087913
+Small-only (Mistral-7B),13,0.007301955797036559
+Small-only (Mistral-7B),14,0.0077386016211607135
+Small-only (Mistral-7B),15,0.008547434151724138
+Small-only (Mistral-7B),16,0.010212629314384748
+Small-only (Mistral-7B),17,0.010518177847090908
+Small-only (Mistral-7B),18,0.012083584007400379
+Small-only (Mistral-7B),19,0.00957962367284
+Small-only (Mistral-7B),20,0.010019960262960894
+Small-only (Mistral-7B),21,0.009857880230205278
+Small-only (Mistral-7B),22,0.008686333045864197
+Small-only (Mistral-7B),23,0.00882565946298077
+Large-only (Llama-2-70B),0,0.07262792091717232
+Large-only (Llama-2-70B),1,0.06172131860833333
+Large-only (Llama-2-70B),2,0.06646808459659091
+Large-only (Llama-2-70B),3,0.061765183448275855
+Large-only (Llama-2-70B),4,0.07543795599926985
+Large-only (Llama-2-70B),5,0.08609521679757084
+Large-only (Llama-2-70B),6,0.0789927091615099
+Large-only (Llama-2-70B),7,0.08258184944318181
+Large-only (Llama-2-70B),8,0.08094761044419642
+Large-only (Llama-2-70B),9,0.07999854193206521
+Large-only (Llama-2-70B),10,0.08223276346910112
+Large-only (Llama-2-70B),11,0.07577741313251392
+Large-only (Llama-2-70B),12,0.07929202798999213
+Large-only (Llama-2-70B),13,0.06868343378715841
+Large-only (Llama-2-70B),14,0.07469509935937499
+Large-only (Llama-2-70B),15,0.08615278246081504
+Large-only (Llama-2-70B),16,0.09956299752166377
+Large-only (Llama-2-70B),17,0.09957417756818181
+Large-only (Llama-2-70B),18,0.1145158018833017
+Large-only (Llama-2-70B),19,0.09426351585899999
+Large-only (Llama-2-70B),20,0.09151166313268155
+Large-only (Llama-2-70B),21,0.10266843516862169
+Large-only (Llama-2-70B),22,0.08586136207870369
+Large-only (Llama-2-70B),23,0.07912663655048077
+Best-single,0,0.0380591834407767
+Best-single,1,0.03139084194
+Best-single,2,0.033288948604545454
+Best-single,3,0.03264728045977012
+Best-single,4,0.0408718372536215
+Best-single,5,0.046765092673684214
+Best-single,6,0.04301749262706271
+Best-single,7,0.04298271214318182
+Best-single,8,0.04587864390714286
+Best-single,9,0.04256910788005671
+Best-single,10,0.04664165759925094
+Best-single,11,0.04168524488801752
+Best-single,12,0.044527115048508634
+Best-single,13,0.038372836302252585
+Best-single,14,0.04116575158511905
+Best-single,15,0.043427055780564265
+Best-single,16,0.055272139188908144
+Best-single,17,0.05771186348
+Best-single,18,0.06440104370018976
+Best-single,19,0.051392295586399996
+Best-single,20,0.05325967926368715
+Best-single,21,0.05381720382991203
+Best-single,22,0.046800667171604936
+Best-single,23,0.046444369048076924
+Verifier cascade,0,0.025716732843147756
+Verifier cascade,1,0.021571648657105556
+Verifier cascade,2,0.02341036195563068
+Verifier cascade,3,0.023837607848701148
+Verifier cascade,4,0.025484931449783
+Verifier cascade,5,0.031251785915340086
+Verifier cascade,6,0.029116833777008248
+Verifier cascade,7,0.030996617636795454
+Verifier cascade,8,0.03043763348784375
+Verifier cascade,9,0.028441237606732752
+Verifier cascade,10,0.029371313066868913
+Verifier cascade,11,0.027789715109138437
+Verifier cascade,12,0.029155906774253924
+Verifier cascade,13,0.02564505875042476
+Verifier cascade,14,0.02806661831998512
+Verifier cascade,15,0.030462055223542322
+Verifier cascade,16,0.03677531275818371
+Verifier cascade,17,0.039399824575290905
+Verifier cascade,18,0.04483308574299431
+Verifier cascade,19,0.034348659176104
+Verifier cascade,20,0.03412896071631006
+Verifier cascade,21,0.033334285197269796
+Verifier cascade,22,0.031901803952126544
+Verifier cascade,23,0.030464192291427883
+Energy-aware router,0,0.014717701329963593
+Energy-aware router,1,0.012564051082
+Energy-aware router,2,0.013030103171107954
+Energy-aware router,3,0.013776952971149425
+Energy-aware router,4,0.015352350959173481
+Energy-aware router,5,0.017982405793279352
+Energy-aware router,6,0.01671918842084571
+Energy-aware router,7,0.017336992785113636
+Energy-aware router,8,0.01794206431234375
+Energy-aware router,9,0.016451182267637053
+Energy-aware router,10,0.01729557703544944
+Energy-aware router,11,0.015783160826331608
+Energy-aware router,12,0.016161569071475666
+Energy-aware router,13,0.014817997724588257
+Energy-aware router,14,0.016022753577053572
+Energy-aware router,15,0.017028341024184955
+Energy-aware router,16,0.020348765558734837
+Energy-aware router,17,0.02170265791047273
+Energy-aware router,18,0.023508592230341557
+Energy-aware router,19,0.01963492890476
+Energy-aware router,20,0.02129331758650838
+Energy-aware router,21,0.01907395241659824
+Energy-aware router,22,0.01730541042910494
+Energy-aware router,23,0.016409118606490383
+Carbon-aware router,0,0.01447843613087682
+Carbon-aware router,1,0.012592819071666667
+Carbon-aware router,2,0.01286796851440341
+Carbon-aware router,3,0.013930095249655173
+Carbon-aware router,4,0.015412385101276287
+Carbon-aware router,5,0.017790544286113357
+Carbon-aware router,6,0.01657839410117574
+Carbon-aware router,7,0.016849638587698865
+Carbon-aware router,8,0.017284732735870535
+Carbon-aware router,9,0.015909731440973535
+Carbon-aware router,10,0.016601413657191012
+Carbon-aware router,11,0.0153970676990207
+Carbon-aware router,12,0.016212367740926218
+Carbon-aware router,13,0.014562020679255909
+Carbon-aware router,14,0.01569085167221726
+Carbon-aware router,15,0.01660698929031348
+Carbon-aware router,16,0.019507677123518197
+Carbon-aware router,17,0.02091830411832727
+Carbon-aware router,18,0.022263672139772296
+Carbon-aware router,19,0.01846211512516
+Carbon-aware router,20,0.019996610184217875
+Carbon-aware router,21,0.01804333833733138
+Carbon-aware router,22,0.016289512002623456
+Carbon-aware router,23,0.016165909238221154
+Carbon-aware router + deferral (CARA),0,0.014058624890001366
+Carbon-aware router + deferral (CARA),1,0.012522812503545457
+Carbon-aware router + deferral (CARA),2,0.013842860777607262
+Carbon-aware router + deferral (CARA),3,0.015549856653721805
+Carbon-aware router + deferral (CARA),4,0.016731103372933973
+Carbon-aware router + deferral (CARA),5,0.018584316266973683
+Carbon-aware router + deferral (CARA),6,0.016799716845094445
+Carbon-aware router + deferral (CARA),7,0.016099249004911033
+Carbon-aware router + deferral (CARA),8,0.017252432698297872
+Carbon-aware router + deferral (CARA),9,0.01564893225790411
+Carbon-aware router + deferral (CARA),10,0.015868432365752812
+Carbon-aware router + deferral (CARA),11,0.015255398326992946
+Carbon-aware router + deferral (CARA),12,0.015262038733374486
+Carbon-aware router + deferral (CARA),13,0.014115292984225087
+Carbon-aware router + deferral (CARA),14,0.01504050393613551
+Carbon-aware router + deferral (CARA),15,0.015497067274816053
+Carbon-aware router + deferral (CARA),16,0.020197181675860466
+Carbon-aware router + deferral (CARA),17,0.02096659216768473
+Carbon-aware router + deferral (CARA),18,0.023058055560728864
+Carbon-aware router + deferral (CARA),19,0.01827013508667647
+Carbon-aware router + deferral (CARA),20,0.020008056835764704
+Carbon-aware router + deferral (CARA),21,0.017261371008726708
+Carbon-aware router + deferral (CARA),22,0.015308547562180452
+Carbon-aware router + deferral (CARA),23,0.014989625937600951
+Oracle (cheapest correct; bound),0,0.015099755564651093
+Oracle (cheapest correct; bound),1,0.01207719076138889
+Oracle (cheapest correct; bound),2,0.014219269702102272
+Oracle (cheapest correct; bound),3,0.012701688440057472
+Oracle (cheapest correct; bound),4,0.014311095002316004
+Oracle (cheapest correct; bound),5,0.01861168962736842
+Oracle (cheapest correct; bound),6,0.01657818090998556
+Oracle (cheapest correct; bound),7,0.017070330451704543
+Oracle (cheapest correct; bound),8,0.017001468754575894
+Oracle (cheapest correct; bound),9,0.01603999312687382
+Oracle (cheapest correct; bound),10,0.017035235981029965
+Oracle (cheapest correct; bound),11,0.014944768113283243
+Oracle (cheapest correct; bound),12,0.016863938960223705
+Oracle (cheapest correct; bound),13,0.014562737285590842
+Oracle (cheapest correct; bound),14,0.015291225153526785
+Oracle (cheapest correct; bound),15,0.01656285944432602
+Oracle (cheapest correct; bound),16,0.01960624092861352
+Oracle (cheapest correct; bound),17,0.020884404134054544
+Oracle (cheapest correct; bound),18,0.024874589202827323
+Oracle (cheapest correct; bound),19,0.019241871879560002
+Oracle (cheapest correct; bound),20,0.020406756127234638
+Oracle (cheapest correct; bound),21,0.018076797665131965
+Oracle (cheapest correct; bound),22,0.01689229053876543
+Oracle (cheapest correct; bound),23,0.016822547614615383

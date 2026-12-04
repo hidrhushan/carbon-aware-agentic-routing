@@ -1,0 +1,9 @@
+policy,Step accuracy (%),Workflow success (%),Energy (Wh/workflow),Carbon (mg CO2e/workflow),Grid intensity at execution (g/kWh)
+Small-only (Mistral-7B),24.52 ± 0.53,2.85 ± 0.40,0.03 ± 0.00,3.89 ± 0.42,128.0
+Large-only (Llama-2-70B),8.89 ± 0.39,2.55 ± 0.16,0.35 ± 0.01,44.91 ± 1.78,128.3
+Best-single,53.60 ± 0.80,21.27 ± 0.84,0.15 ± 0.01,18.94 ± 1.27,128.5
+Verifier cascade,50.61 ± 0.52,15.50 ± 0.56,0.17 ± 0.01,21.21 ± 0.82,128.1
+Energy-aware router,55.14 ± 0.66,21.94 ± 0.84,0.05 ± 0.01,6.48 ± 0.79,128.3
+Carbon-aware router,55.12 ± 0.64,21.93 ± 0.82,0.05 ± 0.01,6.18 ± 0.65,122.2
+Carbon-aware router + deferral (CARA),55.17 ± 0.63,21.96 ± 0.80,0.05 ± 0.01,5.88 ± 0.64,113.7
+Oracle (cheapest correct; bound),72.42 ± 0.66,47.82 ± 1.03,0.05 ± 0.01,6.85 ± 0.85,128.9

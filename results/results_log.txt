@@ -1,0 +1,20 @@
+prompts=36497 families=86 models=['Mistral-7B', 'WizardLM-13B', 'Mixtral-8x7B', 'CodeLlama-34B', 'Yi-34B', 'Llama-2-70B'] slots=17568
+seed 0: best=Yi-34B lam*=0.05 (32s)
+seed 1: best=Yi-34B lam*=0.05 (59s)
+seed 2: best=Yi-34B lam*=0.05 (88s)
+seed 3: best=Yi-34B lam*=0.02 (116s)
+seed 4: best=Yi-34B lam*=0.02 (145s)
+seed 5: best=Yi-34B lam*=0.02 (171s)
+seed 6: best=Yi-34B lam*=0.01 (199s)
+seed 7: best=Yi-34B lam*=0.08 (231s)
+seed 8: best=Yi-34B lam*=0.05 (259s)
+seed 9: best=Yi-34B lam*=0.035 (287s)
+                                  policy  step_acc  step_acc_ci95  wf_success  wf_success_ci95  energy_Wh  energy_Wh_ci95  carbon_g  carbon_g_ci95   ci_exec  ci_exec_ci95
+0                Small-only (Mistral-7B)    0.2452         0.0053      0.0285           0.0040     0.0304          0.0032    0.0039         0.0004  128.0098        1.0197
+1               Large-only (Llama-2-70B)    0.0889         0.0039      0.0255           0.0016     0.3500          0.0129    0.0449         0.0018  128.2854        0.7735
+2                            Best-single    0.5360         0.0080      0.2127           0.0084     0.1473          0.0096    0.0189         0.0013  128.5210        0.8894
+3                       Verifier cascade    0.5061         0.0052      0.1550           0.0056     0.1656          0.0067    0.0212         0.0008  128.1273        0.9681
+4                    Energy-aware router    0.5514         0.0066      0.2194           0.0084     0.0505          0.0062    0.0065         0.0008  128.3297        0.5978
+5                    Carbon-aware router    0.5512         0.0064      0.2193           0.0082     0.0507          0.0056    0.0062         0.0006  122.1602        1.8703
+6  Carbon-aware router + deferral (CARA)    0.5517         0.0063      0.2196           0.0080     0.0518          0.0059    0.0059         0.0006  113.7190        1.8503
+7       Oracle (cheapest correct; bound)    0.7242         0.0066      0.4782           0.0103     0.0531          0.0064    0.0069         0.0008  128.8638        0.8986

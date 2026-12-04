@@ -16,7 +16,8 @@ Only the six open-weight models in RouterBench are used (Mistral-7B, WizardLM-13
 * An agentic workflow is a chain of L steps (default 4) drawn from one task family; it succeeds only if every step is correct. Step correctness is taken from RouterBench's recorded outcome for the chosen model.
 * Energy per step = 0.06 J × active parameters (B) × (output tokens + 0.1 × input tokens) × PUE 1.2. Token counts come from the recorded prompt and response lengths (4 characters per token). This is a **modelled** quantity, not a measurement; relative comparisons do not depend on the 0.06 J and PUE constants.
 * Carbon = energy × actual GB grid intensity in the half-hour the workflow executes. Workflows arrive across 2024 with a diurnal profile; 40 % are deferrable by up to 8 h. The deferral scheduler sees only the forecast.
-* Policies: small-only, large-only, best single model, three-tier verifier cascade, energy-aware learned router, carbon-aware router (energy price scaled by forecast intensity), carbon-aware router + deferral (CARA), and an oracle bound.
+* Workflow task families are drawn in proportion to their size in RouterBench (uniform weighting is a sensitivity case).
+* Policies: small-only, largest model, best single model, verifier cascade over the training-set accuracy/energy Pareto front, energy-aware learned router, carbon-aware router (energy price scaled by forecast intensity), carbon-aware router + deferral (CARA), and an oracle bound.
 * The router is TF-IDF + task family → one logistic regression per model, trained on 60 % of prompts; the operating point is chosen on a 20 % validation split; all results are on the remaining 20 %. Ten random splits; 95 % t-intervals across splits; paired t-tests.
 
 ## Run locally
@@ -31,5 +32,3 @@ python scripts/sensitivity.py
 
 ## Licence
 Code: MIT. Data keep their original licences.
-# carbon-aware-agentic-routing
-Reproducible simulation: carbon-aware routing and deferral of agentic LLM workloads (RouterBench + UK grid carbon intensity 2024)

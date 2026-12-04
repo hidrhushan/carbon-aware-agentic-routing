@@ -3,7 +3,7 @@
  "platform": "Linux-7.0.0-1020-azure-x86_64-with-glibc2.43",
  "numpy": "1.26.4",
  "pandas": "2.2.3",
- "runtime_s": 287.2,
+ "runtime_s": 199.5,
  "args": {
   "seeds": 10,
   "data": "data",
@@ -11,7 +11,10 @@
   "workflows": 20000,
   "steps": 4,
   "defer_frac": 0.4,
-  "slack_h": 8.0
+  "slack_h": 8.0,
+  "family_weighting": "size",
+  "prefill_ratio": 0.1,
+  "use_total_params": false
  },
  "energy_model": {
   "J_PER_TOKEN_PER_B": 0.06,

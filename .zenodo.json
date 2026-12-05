@@ -1,0 +1,29 @@
+{
+  "title": "carbon-aware-agentic-routing: code, data snapshots and results for carbon-aware orchestration of agentic LLM workflows",
+  "description": "Reproducible trace-driven simulation of carbon-aware model routing and temporal deferral (CARA) for multi-step agentic LLM workflows, using RouterBench per-prompt correctness of six open-weight LLMs and Great Britain half-hourly grid carbon intensity for 2024. Runs end to end on GitHub Actions. Accompanies the book chapter 'Carbon-Aware Orchestration of Agentic LLM Workflows: Model Routing and Temporal Shifting for Sustainable Digital Transformation'.",
+  "upload_type": "software",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "Chaudhari, Bhushan S.",
+      "affiliation": "PCET's Pimpri Chinchwad University, Pune, India",
+      "orcid": "0000-0002-9414-3066"
+    }
+  ],
+  "keywords": [
+    "agentic AI",
+    "large language models",
+    "model routing",
+    "carbon-aware computing",
+    "green AI",
+    "sustainable digital transformation"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.57967/hf/1996",
+      "relation": "requires",
+      "scheme": "doi",
+      "resource_type": "dataset"
+    }
+  ]
+}
